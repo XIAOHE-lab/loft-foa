@@ -1,5 +1,7 @@
 # LOFT-FOA
 
+Paper: [Learning to Extract Building Footprints From Off-Nadir Aerial Images](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9743742)
+
 ## 📖 Overview
 
 Following the [BONAI repository](https://github.com/jwwangchn/BONAI), we implemented three versions of LOFT-FOA for building footprint extraction from off-nadir aerial images.
