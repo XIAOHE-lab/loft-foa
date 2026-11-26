@@ -1,5 +1,7 @@
 __pycache__/
 
+/mmdet.egg-info
+
 /data
 /model
 /work_dirs
